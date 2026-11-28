@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
+  <!-- fetch 必须是绝对地址：manifest 仓库已迁到 github.com/zzop13t/manifests，
+       相对的 ".." 会解析成 github.com/zzop13t/，把所有 AOSP 项目指错地方。
+       这里固定指向清华 AOSP 镜像（与原 ".." 相对原 TUNA manifest 完全等价）。 -->
   <remote  name="aosp"
-           fetch=".."
+           fetch="https://mirrors.tuna.tsinghua.edu.cn/git/AOSP"
            review="https://android-review.googlesource.com/" />
   <default revision="refs/tags/android-17.0.0_r1"
            remote="aosp"
