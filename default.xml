@@ -1118,5 +1118,5 @@
 
   <include name="remove.xml" />
   <include name="lineage.xml" />
-  <!-- <include name="abyss.xml" /> -->
+  <include name="abyss.xml" />
 </manifest>

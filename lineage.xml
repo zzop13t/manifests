@@ -5,7 +5,21 @@
            revision="refs/heads/lineage-24.0"
            review="review.lineageos.org" />
 <!-- ===== 取自 LineageOS/android@lineage-24.0  snippets/lineage.xml =====
-       （已按 13t-aosp/manifests@16.2 的取舍，剔除 43 条 LineageOS 品牌/用户可见应用与基建） -->
+       上游 snippet 共 176 条；本工程保留 131 条 + abyss.xml 另覆盖 2 条，剔除 43 条：
+         · LOS 品牌/基建 15：android, lineage-sdk, lineage/{charter,crowdin,hudson,mirror,
+                            scripts,website,wiki,contributors-cloud-generator},
+                            packages/apps/{LineageParts,LineageCustomizer},
+                            packages/overlays/Lineage, vendor/{lineage,crowdin}
+         · LOS 自带应用 20：Aperture AudioFX Backgrounds Camelot Catapult DeskClock Etar
+                            ExactCalculator FlipFlap Gallery2 Glimpse Jelly Profiles Recorder
+                            Seedvault SetupWizard SimpleDeviceConfig SimpleSettingsConfig
+                            Twelve Updater
+         · chromium-webview 5（含 patches + prebuilt/{arm,arm64,x86,x86_64}）
+         · device/lineage/{atv,car} 2
+         · external/google-fonts/google-sans-flex 1
+       注：LOS 另有 111 条「把 AOSP 核心库换成 LineageOS fork」（frameworks/base、art、
+       system/core、Settings 等），本工程一条都不采用 —— 核心库由 AOSP 原版或 abyss.xml 自建 fork 提供。
+       上游依据：LineageOS/android@lineage-24.0 default.xml 的 remote aosp = refs/tags/android-17.0.0_r1 -->
   <project path="bionic" name="LineageOS/android_bionic" groups="pdk"  remote="lineageos" />
   <project path="system/fs/fs_mgr" name="LineageOS/android_system_fs_fs_mgr" groups="pdk"  remote="lineageos" />
   <project path="device/lineage/sepolicy" name="LineageOS/android_device_lineage_sepolicy" remote="lineageos" />
@@ -108,6 +122,7 @@
   <project path="hardware/qcom-caf/sm8750/display/intf" name="LineageOS/android_vendor_qcom_opensource_display-intf" groups="qcom" revision="lineage-24.0-caf-sm8750" remote="lineageos" />
   <project path="hardware/qcom-caf/sm8850/audio/agm" name="LineageOS/android_vendor_qcom_opensource_agm" groups="qcom,kaanapali-audio" revision="lineage-24.0-caf-sm8850" remote="lineageos" />
   <project path="hardware/qcom-caf/sm8850/audio/graphservices" name="LineageOS/android_vendor_qcom_opensource_audioreach-graphservices" groups="qcom,kaanapali-audio" revision="lineage-24.0-caf-sm8850" remote="lineageos" />
+  <project path="hardware/qcom-caf/sm8850/audio/mcs" name="LineageOS/android_vendor_qcom_opensource_audio_mcs" groups="qcom,kaanapali-audio" revision="lineage-24.0-caf-sm8850" remote="lineageos" />
   <project path="hardware/qcom-caf/sm8850/audio/pal" name="LineageOS/android_vendor_qcom_opensource_arpal-lx" groups="qcom,kaanapali-audio" revision="lineage-24.0-caf-sm8850" remote="lineageos" />
   <project path="hardware/qcom-caf/sm8850/audio/primary-hal" name="LineageOS/android_hardware_qcom_audio-ar" groups="qcom,kaanapali-audio" revision="lineage-24.0-caf-sm8850" remote="lineageos" />
   <project path="hardware/qcom-caf/sm8850/data-ipa-cfg-mgr" name="LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr" groups="qcom,kaanapali-vendor" revision="lineage-24.0-caf-sm8850" remote="lineageos" />
