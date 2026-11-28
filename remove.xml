@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- path=bionic -->
+  <remove-project name="platform/bionic" />
+  <!-- path=external/dtc -->
+  <remove-project name="platform/external/dtc" />
+  <!-- path=external/exfatprogs -->
+  <remove-project name="platform/external/exfatprogs" />
+  <!-- path=external/zstd -->
+  <remove-project name="platform/external/zstd" />
+  <!-- path=packages/modules/Bluetooth -->
+  <remove-project name="platform/packages/modules/Bluetooth" />
+  <!-- path=system/fs/fs_mgr -->
+  <remove-project name="platform/system/fs/fs_mgr" />
+  <!-- path=system/sepolicy -->
+  <remove-project name="platform/system/sepolicy" />
+  <!-- path=build/make -->
+  <remove-project name="platform/build" />
+  <!-- path=build/soong -->
+  <remove-project name="platform/build/soong" />
+  <!-- path=frameworks/base -->
+  <remove-project name="platform/frameworks/base" />
+  <!-- path=frameworks/libs/systemui -->
+  <remove-project name="platform/frameworks/libs/systemui" />
+  <!-- path=frameworks/native -->
+  <remove-project name="platform/frameworks/native" />
+  <!-- path=packages/apps/Launcher3 -->
+  <remove-project name="platform/packages/apps/Launcher3" />
+  <!-- path=packages/apps/Settings -->
+  <remove-project name="platform/packages/apps/Settings" />
+  <!-- path=packages/modules/Connectivity -->
+  <remove-project name="platform/packages/modules/Connectivity" />
+  <!-- path=system/core -->
+  <remove-project name="platform/system/core" />
+</manifest>
