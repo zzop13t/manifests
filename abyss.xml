@@ -51,4 +51,10 @@
 
   <project path="vendor/abyss" name="vendor_abyss" remote="abyss" />
   <project path="vendor/microg" name="vendor_extra" remote="abyss" />
+
+  <!-- Basic Call Recorder (prebuilt app wrapped by crDroid) -->
+  <remote name="crdroid"
+          fetch="https://github.com/crdroidandroid"
+          revision="refs/heads/17.0" />
+  <project path="vendor/bcr" name="android_vendor_bcr" remote="crdroid" />
 </manifest>
