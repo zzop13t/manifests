@@ -165,4 +165,18 @@
   <project path="external/zstd" name="LineageOS/android_external_zstd" remote="lineageos" />
   <project path="packages/modules/Bluetooth" name="LineageOS/android_packages_modules_Bluetooth" groups="pdk" remote="lineageos" />
   <project path="system/sepolicy" name="LineageOS/android_system_sepolicy" groups="pdk" remote="lineageos" />
+
+  <!-- ===== external/chromium-webview：改用 LineageOS 布局 =====
+       Android.bp / README 由 patches 仓库的 linkfile 生成软链；webview 模块定义在
+       patches/os_pickup.bp（固定路径 prebuilt/<arch>/webview.apk，不再是 AOSP 那套
+       按 RELEASE_PACKAGE_WEBVIEW_VERSION 选版本目录的 soong_config 机制）。
+       prebuilt_{arm,x86,x86_64} 本机 64-bit-only 用不到，先只同步 patches + prebuilt_arm64。 -->
+  <project path="external/chromium-webview/patches" name="LineageOS/android_external_chromium-webview_patches" groups="pdk" revision="main" remote="lineageos" >
+    <linkfile src="os_pickup.bp" dest="external/chromium-webview/Android.bp" />
+    <linkfile src="README" dest="external/chromium-webview/README" />
+  </project>
+  <project path="external/chromium-webview/prebuilt/arm" name="LineageOS/android_external_chromium-webview_prebuilt_arm" groups="pdk" revision="main" remote="lineageos" />
+  <project path="external/chromium-webview/prebuilt/arm64" name="LineageOS/android_external_chromium-webview_prebuilt_arm64" groups="pdk" revision="main" remote="lineageos" />
+  <project path="external/chromium-webview/prebuilt/x86" name="LineageOS/android_external_chromium-webview_prebuilt_x86" groups="pdk" revision="main" remote="lineageos" />
+  <project path="external/chromium-webview/prebuilt/x86_64" name="LineageOS/android_external_chromium-webview_prebuilt_x86_64" groups="pdk" revision="main" remote="lineageos" />
 </manifest>

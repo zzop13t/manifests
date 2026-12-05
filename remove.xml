@@ -32,4 +32,7 @@
   <remove-project name="platform/packages/modules/Connectivity" />
   <!-- path=system/core -->
   <remove-project name="platform/system/core" />
+  <!-- path=external/chromium-webview（AOSP 原版无版本目录机制，改用 LineageOS 的
+       patches + prebuilt/{arm,arm64,x86,x86_64} 布局，见 lineage.xml） -->
+  <remove-project name="platform/external/chromium-webview" />
 </manifest>
