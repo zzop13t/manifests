@@ -32,6 +32,10 @@
   <remove-project name="platform/packages/modules/Connectivity" />
   <!-- path=system/core -->
   <remove-project name="platform/system/core" />
+  <!-- path=packages/apps/DeskClock -->
+  <remove-project name="platform/packages/apps/DeskClock" />
+  <!-- path=system/netd -->
+  <remove-project name="platform/system/netd" />
   <!-- path=external/chromium-webview（AOSP 原版无版本目录机制，改用 LineageOS 的
        patches + prebuilt/{arm,arm64,x86,x86_64} 布局，见 lineage.xml） -->
   <remove-project name="platform/external/chromium-webview" />

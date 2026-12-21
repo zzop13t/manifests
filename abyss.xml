@@ -22,8 +22,12 @@
   <project path="frameworks/native" name="android_frameworks_native" groups="pdk,sysui-studio" remote="abyss" />
   <project path="frameworks/libs/systemui" name="frameworks_libs_systemui" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="abyss" />
   <project path="system/core" name="android_system_core" groups="pdk" remote="abyss" />
+  <project path="system/adblock" name="system_adblock" groups="pdk" remote="abyss" />
+  <project path="system/netd" name="android_system_netd" groups="pdk" remote="abyss" />
+  <project path="system/sepolicy" name="android_system_sepolicy" groups="pdk" remote="abyss" />
 
   <project path="packages/apps/Settings" name="packages_apps_settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="abyss" />
+  <project path="packages/apps/DeskClock" name="packages_apps_DeskClock" groups="pdk-fs" remote="abyss" />
   <project path="packages/modules/Connectivity" name="packages_modules_connectivity" groups="pdk-cw-fs,pdk-fs" remote="abyss" />
   
   <project path="packages/apps/Launcher3" name="packages_apps_Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" remote="abyss" />
@@ -48,6 +52,7 @@
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8850/Android.bp" />
   </project>
   <project path="hardware/lineage/compat" name="android_hardware_lineage_compat" remote="abyss" />
+  <project path="hardware/lineage/interfaces" name="android_hardware_lineage_interfaces" remote="abyss" />
 
   <project path="vendor/abyss" name="vendor_abyss" remote="abyss" />
   <project path="vendor/microg" name="vendor_extra" remote="abyss" />

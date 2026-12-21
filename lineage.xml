@@ -34,7 +34,6 @@
   <project path="external/unrar" name="LineageOS/android_external_unrar" remote="lineageos" />
   <project path="external/vim" name="LineageOS/android_external_vim" remote="lineageos" />
   <project path="hardware/lineage/generic-ims" name="LineageOS/android_hardware_lineage_generic-ims" remote="lineageos" />
-  <project path="hardware/lineage/interfaces" name="LineageOS/android_hardware_lineage_interfaces" remote="lineageos" />
   <project path="packages/apps/Canvas" name="LineageOS/android_packages_apps_Canvas" remote="lineageos" />
   <project path="packages/apps/EuiccPolicy" name="LineageOS/android_packages_apps_EuiccPolicy" remote="lineageos" />
   <project path="packages/apps/FMRadio" name="LineageOS/android_packages_apps_FMRadio" remote="lineageos" />
@@ -160,11 +159,10 @@
 
   <!-- Infrastructure -->
 
-  <!-- ===== 取自 LineageOS/android@lineage-24.0  default.xml 的部分内容（4 条，被 remove.xml 移除后需补回）===== -->
+  <!-- ===== 取自 LineageOS/android@lineage-24.0  default.xml 的部分内容（3 条，被 remove.xml 移除后需补回）===== -->
   <project path="external/dtc" name="LineageOS/android_external_dtc" groups="pdk" remote="lineageos" />
   <project path="external/zstd" name="LineageOS/android_external_zstd" remote="lineageos" />
   <project path="packages/modules/Bluetooth" name="LineageOS/android_packages_modules_Bluetooth" groups="pdk" remote="lineageos" />
-  <project path="system/sepolicy" name="LineageOS/android_system_sepolicy" groups="pdk" remote="lineageos" />
 
   <!-- ===== external/chromium-webview：改用 LineageOS 布局 =====
        Android.bp / README 由 patches 仓库的 linkfile 生成软链；webview 模块定义在
