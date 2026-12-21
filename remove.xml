@@ -36,6 +36,8 @@
   <remove-project name="platform/packages/apps/DeskClock" />
   <!-- path=system/netd -->
   <remove-project name="platform/system/netd" />
+  <!-- path=system/security -->
+  <remove-project name="platform/system/security" />
   <!-- path=external/cldr -->
   <remove-project name="platform/external/cldr" />
   <!-- path=external/icu -->
