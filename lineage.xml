@@ -164,6 +164,18 @@
   <project path="external/zstd" name="LineageOS/android_external_zstd" remote="lineageos" />
   <project path="packages/modules/Bluetooth" name="LineageOS/android_packages_modules_Bluetooth" groups="pdk" remote="lineageos" />
 
+  <!-- ===== AOSP 模块改用 LineageOS fork（时区/安全修复）===== -->
+  <project path="external/cldr" name="LineageOS/android_external_cldr" groups="pdk" remote="lineageos" />
+  <project path="external/icu" name="LineageOS/android_external_icu" groups="pdk" remote="lineageos" />
+  <project path="libcore" name="LineageOS/android_libcore" groups="pdk,sysui-studio" remote="lineageos" />
+  <project path="system/timezone" name="LineageOS/android_system_timezone" groups="pdk" remote="lineageos" />
+  <project path="system/zygote" name="LineageOS/android_system_zygote" groups="pdk" remote="lineageos" />
+  <project path="packages/modules/CellBroadcastService" name="LineageOS/android_packages_modules_CellBroadcastService" groups="pdk" remote="lineageos" />
+  <project path="packages/modules/CrashRecovery" name="LineageOS/android_packages_modules_CrashRecovery" groups="pdk-cw-fs,pdk-fs" remote="lineageos" />
+  <project path="packages/modules/Media" name="LineageOS/android_packages_modules_Media" groups="pdk" remote="lineageos" />
+  <project path="system/apex" name="LineageOS/android_system_apex" groups="pdk" remote="lineageos" />
+  <project path="packages/modules/ImsStack" name="LineageOS/android_packages_modules_ImsStack" groups="pdk" remote="lineageos" />
+
   <!-- ===== external/chromium-webview：改用 LineageOS 布局 =====
        Android.bp / README 由 patches 仓库的 linkfile 生成软链；webview 模块定义在
        patches/os_pickup.bp（固定路径 prebuilt/<arch>/webview.apk，不再是 AOSP 那套

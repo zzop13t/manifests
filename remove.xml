@@ -36,6 +36,26 @@
   <remove-project name="platform/packages/apps/DeskClock" />
   <!-- path=system/netd -->
   <remove-project name="platform/system/netd" />
+  <!-- path=external/cldr -->
+  <remove-project name="platform/external/cldr" />
+  <!-- path=external/icu -->
+  <remove-project name="platform/external/icu" />
+  <!-- path=libcore -->
+  <remove-project name="platform/libcore" />
+  <!-- path=system/timezone -->
+  <remove-project name="platform/system/timezone" />
+  <!-- path=system/zygote -->
+  <remove-project name="platform/system/zygote" />
+  <!-- path=packages/modules/CellBroadcastService -->
+  <remove-project name="platform/packages/modules/CellBroadcastService" />
+  <!-- path=packages/modules/CrashRecovery -->
+  <remove-project name="platform/packages/modules/CrashRecovery" />
+  <!-- path=packages/modules/Media -->
+  <remove-project name="platform/packages/modules/Media" />
+  <!-- path=system/apex -->
+  <remove-project name="platform/system/apex" />
+  <!-- path=packages/modules/ImsStack -->
+  <remove-project name="platform/packages/modules/ImsStack" />
   <!-- path=external/chromium-webview（AOSP 原版无版本目录机制，改用 LineageOS 的
        patches + prebuilt/{arm,arm64,x86,x86_64} 布局，见 lineage.xml） -->
   <remove-project name="platform/external/chromium-webview" />
